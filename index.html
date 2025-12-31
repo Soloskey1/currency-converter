@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-money-bill-wave"></i> Currency Converter</h1>
+            <p class="subtitle">Real-time exchange rates</p>
+        </header>
+
+        <main>
+            <div class="converter-card">
+                <div class="amount-section">
+                    <label for="amount">Amount</label>
+                    <div class="input-group">
+                        <span class="currency-symbol" id="from-symbol">$</span>
+                        <input type="number" id="amount" value="1" min="0" step="0.01">
+                    </div>
+                </div>
+
+                <div class="currency-section">
+                    <div class="currency-selector">
+                        <label for="from-currency">From</label>
+                        <select id="from-currency">
+                            <option value="USD">USD - United States Dollar</option>
+                            <option value="EUR">EUR - Euro</option>
+                            <option value="GBP">GBP - British Pound</option>
+                            <option value="JPY">JPY - Japanese Yen</option>
+                            <option value="CAD">CAD - Canadian Dollar</option>
+                            <option value="AUD">AUD - Australian Dollar</option>
+                            <option value="CHF">CHF - Swiss Franc</option>
+                            <option value="CNY">CNY - Chinese Yuan</option>
+                            <option value="INR">INR - Indian Rupee</option>
+                            <option value="NGN">NGN - Nigerian Naira</option>
+                        </select>
+                    </div>
+
+                    <div class="swap-button-container">
+                        <button id="swap-currencies" class="swap-btn" title="Swap currencies">
+                            <i class="fas fa-exchange-alt"></i>
+                        </button>
+                    </div>
+
+                    <div class="currency-selector">
+                        <label for="to-currency">To</label>
+                        <select id="to-currency">
+                            <option value="NGN">NGN - Nigerian Naira</option>
+                            <option value="USD">USD - United States Dollar</option>
+                            <option value="EUR">EUR - Euro</option>
+                            <option value="GBP">GBP - British Pound</option>
+                            <option value="JPY">JPY - Japanese Yen</option>
+                            <option value="CAD">CAD - Canadian Dollar</option>
+                            <option value="AUD">AUD - Australian Dollar</option>
+                            <option value="CHF">CHF - Swiss Franc</option>
+                            <option value="CNY">CNY - Chinese Yuan</option>
+                            <option value="INR">INR - Indian Rupee</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="result-section">
+                    <div class="conversion-result">
+                        <div class="result-label">Converted Amount</div>
+                        <div class="result-value">
+                            <span id="to-symbol">₦</span>
+                            <span id="converted-amount">0.00</span>
+                        </div>
+                        <div class="exchange-rate" id="exchange-rate-display">
+                            1 USD = 0.00 NGN
+                        </div>
+                    </div>
+
+                    <button id="convert-btn" class="convert-button">
+                        <i class="fas fa-sync-alt"></i> Convert
+                    </button>
+                </div>
+
+                <div class="last-updated">
+                    <p id="rate-update-time">Rates last updated: Loading...</p>
+                </div>
+            </div>
+
+            <div class="history-card">
+                <h2><i class="fas fa-history"></i> Conversion History</h2>
+                <div class="history-list" id="history-list">
+                    <!-- History items will be added here dynamically -->
+                    <div class="empty-history">
+                        <i class="fas fa-clock"></i>
+                        <p>Your conversion history will appear here</p>
+                    </div>
+                </div>
+                <button id="clear-history" class="clear-history-btn">
+                    <i class="fas fa-trash"></i> Clear History
+                </button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Currency data provided by <a href="https://www.frankfurter.app/" target="_blank">Frankfurter API</a></p>
+            <p class="note">&copy; All rights reserved. Created by Solomon Afolabi. </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
