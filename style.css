@@ -3,11 +3,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-family: 'Inter', sans-serif;
 }
 
 body {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #f0af4f, #ff3131);
     color: #333;
     min-height: 100vh;
     display: flex;
@@ -222,7 +222,7 @@ main {
 }
 
 .currency-symbol {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #f0af4f, #ff3131);
     padding: 0 20px; /* Reduced padding for mobile */
     font-weight: 700;
     font-size: 1.5rem; /* Smaller for mobile */
@@ -230,7 +230,7 @@ main {
     height: 60px; /* Reduced height for mobile */
     display: flex;
     align-items: center;
-    border-right: 2px solid rgba(255, 255, 255, 0.2);
+    border-right: 2px solid rgba(209, 137, 28, 0.2);
     font-family: 'Montserrat', sans-serif;
     min-width: 70px; /* Ensure consistent width */
     justify-content: center;
@@ -362,7 +362,7 @@ main {
     width: 50px; /* Smaller for mobile */
     height: 50px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #f0af4f, #ff3131);
     color: white;
     border: none;
     display: flex;
@@ -460,12 +460,12 @@ main {
 }
 
 #to-symbol {
-    color: #667eea;
+    color: hsl(355, 89%, 56%);
     margin-right: 6px; /* Reduced for mobile */
 }
 
 .exchange-rate {
-    color: #38a169;
+    color: #d33751;
     font-weight: 600;
     font-size: 1rem; /* Slightly smaller */
     font-family: 'Inter', sans-serif;
@@ -481,7 +481,7 @@ main {
 }
 
 .convert-button {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #f0af4f, #ff3131);
     color: white;
     border: none;
     border-radius: 10px; /* Slightly smaller */
@@ -642,8 +642,8 @@ main {
 }
 
 .clear-history-btn {
-    background: linear-gradient(135deg, #ed8936 0%, #dd6b20 100%);
-    color: white;
+    background: hsl(0, 78%, 49%);
+    color: rgb(255, 255, 255);
     border: none;
     border-radius: 10px; /* Slightly smaller */
     padding: 14px 20px; /* Reduced for mobile */
